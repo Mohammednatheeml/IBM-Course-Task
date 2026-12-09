@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mohammed Natheem - Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2 class="logo">Mohammed Natheem</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Project details</a>
+            <a href="#skills">Skills</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+    </header>
+
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+
+        <img
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+        alt="Profile Image"
+        class="profile-img">
+
+        <div class="about-content">
+
+            <h1>Hi, I'm Mohammed Natheem</h1>
+
+            <h3>Java Full Stack Developer</h3>
+
+            <p>
+                I recently completed my Bachelor of Engineering in
+                Computer Science. I am passionate about developing
+                web applications using Java, Spring Boot, React.js
+                and MySQL. I enjoy learning new technologies,
+                solving problems and building user-friendly applications.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+
+        <h1>Skills</h1>
+
+        <div class="skill-container">
+
+            <div class="skill-card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+                <p>Core Java, OOP</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Spring Boot</h3>
+                <p>REST APIs</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Web Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Frontend Logic</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-react"></i>
+                <h3>React.js</h3>
+                <p>Frontend Development</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>MySQL</h3>
+                <p>Database</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+        <h1>Projects</h1>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h2>AI-Based Soil Fertility Analysis</h2>
+
+                <p>
+                    Developed a machine learning application to predict
+                    soil nutrients such as Nitrogen, Phosphorus and
+                    Potassium using spectral data.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h2>Hospital Appointment System</h2>
+
+                <p>
+                    Developed a hospital appointment application
+                    to manage patient details, doctor information
+                    and appointment bookings.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h2>Resume Screener</h2>
+
+                <p>
+                    Developed a resume screening application that
+                    analyzes resumes and identifies relevant skills
+                    based on job requirements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Recommendations Section -->
+    <section id="recommendations">
+
+        <h1>Recommendations</h1>
+
+        <div id="recommendation-list" class="recommendation-container">
+
+            <div class="recommendation">
+                "Natheem is a quick learner with good problem-solving
+                skills and a strong interest in software development."
+            </div>
+
+            <div class="recommendation">
+                "He demonstrates excellent teamwork and dedication.
+                His ability to understand technical concepts is impressive."
+            </div>
+
+            <div class="recommendation">
+                "A hardworking and enthusiastic developer who is
+                always ready to learn new technologies and take on challenges."
+            </div>
+
+        </div>
+
+
+        <!-- Add Recommendation Form -->
+        <div class="recommendation-form">
+
+            <h2>Leave a Recommendation</h2>
+
+            <textarea
+                id="new-recommendation"
+                placeholder="Write your recommendation here...">
+            </textarea>
+
+            <button onclick="addRecommendation()">
+                Submit
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Confirmation Popup -->
+    <div id="popup" class="popup">
+
+        <p>Thank you for leaving a recommendation!</p>
+
+        <button onclick="closePopup()">OK</button>
+
+    </div>
+
+
+    <!-- Home Icon -->
+    <a href="#about" class="home-icon">
+        <i class="fa-solid fa-house"></i>
+    </a>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Mohammed Natheem | Portfolio</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
