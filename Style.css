@@ -44,7 +44,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #ffcc00;
+    color: #00ff37;
     font-weight: bold;
     text-decoration: underline;
     cursor: pointer;
