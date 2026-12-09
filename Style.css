@@ -262,7 +262,7 @@ button:hover {
 }
 
 .popup button {
-    background-color: white;
+    background-color: rgb(151, 32, 32);
     color: #7600bc;
 
     border: 2px solid #7600bc;
